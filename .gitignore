@@ -1,0 +1,28 @@
+# Dataset — do not commit
+data/*.csv
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.env
+.venv
+env/
+venv/
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Saved models
+*.pkl
+*.joblib
+*.cbm
+
+# Distribution
+dist/
+build/
+*.egg-info/

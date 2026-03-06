@@ -1,0 +1,7 @@
+Model,Stage,MSE,R^2,Notes
+Random Forest,Before Scaling,8035.213957,0.922409,Default sklearn RF
+Gradient Boosting,Before Scaling,3656.281448,0.964694,Default sklearn GB
+Random Forest,After Scaling,0.002665,0.924160,MinMaxScaler on X and y
+Gradient Boosting,After Scaling,0.001239,0.964735,MinMaxScaler on X and y
+Random Forest,Hyperparameter Tuning,0.002794,0.920515,"GridSearchCV: 81 combos, 5-fold CV"
+Gradient Boosting,Hyperparameter Tuning,0.000558,0.984116,"GridSearchCV: 243 combos, 5-fold CV — BEST"

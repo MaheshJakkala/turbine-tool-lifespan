@@ -1,0 +1,5 @@
+Model,Stage,Accuracy (%),Notes
+SVC,Before Hyperparameter Tuning,65.5,Default sklearn SVC
+SVC,After Hyperparameter Tuning,82.0,"GridSearchCV: 48 combos, 5-fold CV; best: C=0.1, kernel=poly, gamma=1"
+CatBoost,Before Hyperparameter Tuning,93.0,"iterations=100, depth=6, lr=0.1"
+CatBoost,After Hyperparameter Tuning,94.5,"GridSearchCV: 54 combos, 3-fold CV; best: depth=4, iterations=200, l2_leaf_reg=3, lr=0.1 — BEST"
